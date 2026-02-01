@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garanties - PC Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container">
+      <span><i class="fas fa-headset"></i> Notre support est à l'écoute 24/7 !</span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-text"><i class="fas fa-wave-square"></i> PC<span class="logo-up">Shop</span></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html#products" class="nav-link">PC Gamer</a>
+        <a href="index.html#customPcSection" class="nav-link">PC sur mesure</a>
+        <a href="index.html#products" class="nav-link">PC Portables</a>
+        <a href="index.html#products" class="nav-link">Écrans gamer</a>
+        <a href="index.html#products" class="nav-link">Périphériques</a>
+        <a href="index.html#avis-clients" class="nav-link">Avis clients</a>
+      </nav>
+      <div class="header-actions">
+        <a href="index.html" class="btn-login">Se connecter</a>
+        <a href="index.html" class="btn-cart" title="Panier">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+      <button class="mobile-menu-btn" onclick="document.getElementById('mobileMenu').classList.toggle('active')" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#products" class="nav-link">PC Gamer</a>
+    <a href="index.html#customPcSection" class="nav-link">PC sur mesure</a>
+    <a href="index.html#products" class="nav-link">PC Portables</a>
+    <a href="index.html#products" class="nav-link">Écrans gamer</a>
+    <a href="index.html#products" class="nav-link">Périphériques</a>
+    <a href="index.html#avis-clients" class="nav-link">Avis clients</a>
+    <a href="index.html" class="btn-login-mobile">Se connecter</a>
+  </div>
+
+  <main class="legal-page-main">
+    <div class="container">
+      <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+      <h1 class="legal-page-title"><i class="fas fa-shield-alt"></i> Garanties</h1>
+      <div class="legal-page-content">
+        <p><strong>Garantie constructeur :</strong> 2 ans sur les PC et écrans (selon fabricant).</p>
+        <p><strong>Garantie légale :</strong> Conformité et vices cachés (art. L217-4 et suivants du Code de la consommation).</p>
+        <p><strong>SAV :</strong> Réclamation sous 48 h après réception. Produits défectueux : échange ou réparation selon cas. Pièces et main-d'œuvre couvertes pendant la garantie.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <span class="logo-text footer-logo-text"><i class="fas fa-wave-square"></i> PC<span class="logo-up">Shop</span></span>
+          <p>La référence pour les PC gamer en France !</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-discord"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produits</h4>
+          <ul>
+            <li><a href="index.html#products">PC Gamer</a></li>
+            <li><a href="index.html#products">PC Portables</a></li>
+            <li><a href="index.html#products">Écrans</a></li>
+            <li><a href="index.html#products">Périphériques</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="apropos.html">À propos</a></li>
+            <li><a href="livraison.html">Livraison</a></li>
+            <li><a href="garanties.html">Garanties</a></li>
+            <li><a href="cgv.html">CGV</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-envelope"></i> contact@pcshop.fr</li>
+            <li>Rayan H.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-text-block">
+          <p>&copy; 2024 PC Shop. Tous droits réservés.</p>
+        </div>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
